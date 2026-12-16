@@ -14,7 +14,7 @@
 ---
 ## 🎥 Website Demo
 
-If you want to watch the full demo of our website, then 👉 [Click Here](https://drive.google.com/file/d/1B6XWvn1-kmzzv42f4vD0ClYqcs_kjK_q/view?usp=sharing)
+If you want to watch the full demo of our website, then you can check it here 👉 [Click Here](https://drive.google.com/file/d/1B6XWvn1-kmzzv42f4vD0ClYqcs_kjK_q/view?usp=sharing)
 
 
 ## 📑 Table of Contents
